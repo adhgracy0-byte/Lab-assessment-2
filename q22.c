@@ -1,22 +1,22 @@
 #include <stdio.h>
-int main()
+int main() 
 {
-    int n, temp, d, f, s = 0;//n=number, d=digit, f=factorial, s=sum
+    int n, temp, d, f, s = 0;
     scanf("%d", &n);
     temp = n;
-    while (temp > 0) 
-    {
+    while (temp > 0)
+        {
         d = temp % 10;
         f = 1;
-    }
-        while (d > 1)
-          {
+        while (d > 1) 
+        {
             f *= d;
             d--;
         }
         s += f;
         temp /= 10;
     }
+
     if (n == s)
     {
         printf("Strong");
