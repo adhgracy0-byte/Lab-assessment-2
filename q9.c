@@ -7,7 +7,7 @@ int main()
     printf("2. Subtraction (-)\n");
     printf("3. Multiplication (*)\n");
     printf("4. Division (/)\n");
-    printf("5. Modulus (%%)\n");
+    printf("5. Remainder(%)\n");
     printf("Enter your choice (1 to 5): ");
     scanf("%d", &ch);
     printf("Enter two integers: ");
